@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.16.4](https://github.com/bertux/lsp-smart-contracts/compare/lsp1delegate-contracts-v0.16.3...lsp1delegate-contracts-v0.16.4) (2026-09-11)
+
+
+### Bug Fixes
+
+* add repository field to all child package.json files ([6d1265e](https://github.com/bertux/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/bertux/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* repair broken imports in release scripts ([4b4c931](https://github.com/bertux/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+* resolve `solidity-bytes-utils` dependency to `0.8.4` to remove trufflehd-wallet and other vulnerabilities in dependencies ([cbe21e9](https://github.com/bertux/lsp-smart-contracts/commit/cbe21e99ec3b6a74136c17cc364f3d00f6ddd37b))
+
 ## [0.16.3](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp1delegate-contracts-v0.16.2...lsp1delegate-contracts-v0.16.3) (2026-05-25)
 
 

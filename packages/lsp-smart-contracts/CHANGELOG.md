@@ -2,6 +2,39 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [0.18.0](https://github.com/bertux/lsp-smart-contracts/compare/lsp-smart-contracts-v0.17.4...lsp-smart-contracts-v0.18.0) (2026-09-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* upgrade pragma version for LSP8 contracts in `@lukso/lsp-smart-contracts` package
+* change `if ... revert` with `require` + custom `error` in LSP7
+
+### Features
+
+* add LSP26 Type Ids to `LSP1_TYPE_IDS` constant list in `@lukso/lsp-smart-contracts` ([9f5c347](https://github.com/bertux/lsp-smart-contracts/commit/9f5c3471b153c10dd67495d1606882f63553aab5))
+* create proxy version of CustomizableToken ([eded50a](https://github.com/bertux/lsp-smart-contracts/commit/eded50aeac5444b50a8840fc1a67ac3c71f96bd6))
+
+
+### Bug Fixes
+
+* `package-lock.json` to re-trigger release of LSP7/8 packages ([6c4747c](https://github.com/bertux/lsp-smart-contracts/commit/6c4747cbec5e116a90fd2ac11ac381859c86f2b7))
+* add repository field to all child package.json files ([6d1265e](https://github.com/bertux/lsp-smart-contracts/commit/6d1265e772eae52aa321fa06e9e0a6863e6ea91d))
+* bump intra-workspace @lukso/* deps to current versions ([89e8341](https://github.com/bertux/lsp-smart-contracts/commit/89e83416a077d24cc76b55ade11ecc0d98bd76b4))
+* repair broken imports in release scripts ([4b4c931](https://github.com/bertux/lsp-smart-contracts/commit/4b4c931dda5eb0d1b2b8d286c916484abdeade2e))
+* resolve `solidity-bytes-utils` dependency to `0.8.4` to remove trufflehd-wallet and other vulnerabilities in dependencies ([cbe21e9](https://github.com/bertux/lsp-smart-contracts/commit/cbe21e99ec3b6a74136c17cc364f3d00f6ddd37b))
+
+
+### Reverts
+
+* remove LSP1 changes from PR 1067 ([e2b8b43](https://github.com/bertux/lsp-smart-contracts/commit/e2b8b4341720162aba31b7ae380820081f5050f9))
+
+
+### Code Refactoring
+
+* change `if ... revert` with `require` + custom `error` in LSP7 ([53ad54f](https://github.com/bertux/lsp-smart-contracts/commit/53ad54fdf736e2a449948efa39c9f05cc7024b58))
+* upgrade pragma version for LSP8 contracts in `@lukso/lsp-smart-contracts` package ([87a0174](https://github.com/bertux/lsp-smart-contracts/commit/87a01744f6ed7726aefaff041aaf308bd1bd721e))
+
 ## [0.17.4](https://github.com/lukso-network/lsp-smart-contracts/compare/lsp-smart-contracts-v0.17.3...lsp-smart-contracts-v0.17.4) (2026-06-02)
 
 
